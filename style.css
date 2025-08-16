@@ -1,0 +1,41 @@
+body {
+    width: 100%;
+    height: 100hv;
+    font-family: sans-serif;
+    font-variant: small-caps;
+    background-color: #EAF6F6;
+    color: #4B4B4B;
+    font-size: 20PX;
+}
+p {
+    font-size: 1.0em;
+}
+
+h1 {
+    font-size: 1.8rem;
+}
+
+h2 {
+    font-size: 1.4rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+section {
+    text-indent: 1.5;
+    text-align: center;
+}
+
+div {
+    text-align: center;
+}
+
+footer  {
+    text-align: right;
+}
+
+aside {
+    text-align: right;
+}
